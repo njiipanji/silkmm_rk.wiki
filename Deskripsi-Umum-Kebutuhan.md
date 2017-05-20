@@ -2,4 +2,3 @@
 
 ## 3.2 Deskripsi Fungsional
 1. 
-*
